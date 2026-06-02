@@ -1,0 +1,11 @@
+pdfplumber
+pymupdf
+faiss-cpu
+streamlit
+ollama
+groq
+python-dotenv
+pandas
+numpy
+langchain
+langchain-google-genai

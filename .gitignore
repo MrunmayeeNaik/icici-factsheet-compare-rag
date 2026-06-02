@@ -1,0 +1,8 @@
+.env
+__pycache__/
+CLAUDE.md
+*.pyc
+*.tmp.*
+rag/embedder.py.tmp.23520.343c4fa95c19
+rag/generator.py.tmp.12960.ba9728f1fa11
+venv/
